@@ -1,17 +1,22 @@
-## GUI-Database Program
+## **## GUI-Database Program**
 
 This is a clients database management software for M&S protech autorepair. This program allows the user to login with 2 types of credential, admin with full control and User with only able to view information but not make changes.
 At the Admin GUI the user will be able to perform the next activities: • see all clients by clicking “Load all clients” • Add clients by filling the form on the right side, click add when you are done with the info. To add a new client click clear form before adding new information. • Search clients by Id to make modifications, after modify email you click in Update
-
-NOTE : 
-•	The credentials for login with Admin are: username = milko and password= hello
-•	The credentials for login with user are : username = grecia and password = hello
-•	This program was designed with sqlite Studio for mac. Please refer to references to find installation steps and instruction about how to use it. 
-•	Check this video for and explanation on how this program works:
+##                                                                                                              
+### NOTE : 
+* The credentials for login with Admin are: username = milko and password= hello
+* The credentials for login with user are : username = grecia and password = hello
+* This program was designed with sqlite Studio for mac. Please refer to references to find installation steps and instruction about how to use it. 
+* Check this video for and explanation on how this program works:
 https://www.youtube.com/watch?v=M4g3ncXMiVw&t=3s
+##                                                                                                              
+### HOW THE PROGRAM WORKS:
+
+/Users/milkodelcastillo/IntelliJ/MyProject/readme gift.gif
 
 
-How this program works:
+
+
 
 
 
@@ -77,5 +82,3 @@ https://bitbucket.org/xerial/sqlite-jdbc/downloads/
 
 o	Download SQLite Studio from his link:
 https://sqlitestudio.pl/index.rvt?act=download
-
-
