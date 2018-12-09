@@ -7,31 +7,19 @@ At the Admin GUI the user will be able to perform the next activities: • see a
 * The credentials for login with Admin are: username = milko and password= hello
 * The credentials for login with user are : username = grecia and password = hello
 * This program was designed with sqlite Studio for mac. Please refer to references to find installation steps and instruction about how to use it. 
-* Check this video for and explanation on how this program works:
+* Check this video for an explanation on how this program works:
 https://www.youtube.com/watch?v=M4g3ncXMiVw&t=3s
 ##                                                                                                              
 ### HOW THE PROGRAM WORKS:
 
-/Users/milkodelcastillo/IntelliJ/MyProject/readme gift.gif
+![](https://github.com/delcastGitHub/GUI-Database-Final/blob/master/how%20it%20works%20gif.gif)
 
-
-
-
-
-
-
-
-
-
-
-
-About GUI Design
+##                                                                                                              
+### ABOUT GUI DESIGN:
 
 This program has 3 GUI: login, admin, and User. All GUIs were design with SceneBuilder app. SceneBuilder is a visual layout tool that lets users quickly design JavaFX application without coding. 
 
-
-
-Login interface:
+**Login interface:**
 
 The Login GUI displays the database status, recollect the login credentials: username, password and type (admin or user). It compares with the table login to check if the credentials are correct. After the check, the program displays the next interface depending of the type of login: if is admin, it shows the admin interface; if is user, it displays the user interface.
 
@@ -51,24 +39,14 @@ User GUI :
 
 This interface allows the user to only view the client’s records, and to perform searches by ID.
 
-
-About the evaluation rubric for this  GUI Database 2 rubric : 
+##                                                                                                              
+### ABOUT THE EVALUATION RUBRIC FOR THIS GUI DATABASE 2:
 
 https://docs.google.com/spreadsheets/d/1jENM7TZuNQ6QU18a7-_6MhX7dkCNMOk96_2df9_rvi4/edit?usp=sharing
 
+##                                                                                                              
+### REFERENCES:
 
-
-
-
-
-
-
-
-
-
-
-
-References
 •	To install JavaFX Scene Builder :
 https://www.oracle.com/technetwork/java/javase/downloads/javafxscenebuilder-info-2157684.html
 
